@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Trade Box AI — AI Trading Intelligence</title>
+  <meta name="description" content="Trade Box AI — a modern AI-powered trading intelligence dashboard.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#home"><span class="logo">TB</span><span>Trade Box <b>AI</b></span></a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#markets">Markets</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn small" href="#dashboard">Open Dashboard</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="pill">● AI-POWERED TRADING INTELLIGENCE</div>
+        <h1>Trade smarter.<br><span>See the market differently.</span></h1>
+        <p>Trade Box AI brings market insights, portfolio tools and an intelligent trading workspace into one clean dashboard.</p>
+        <div class="actions">
+          <a class="btn" href="#dashboard">Explore Dashboard →</a>
+          <a class="ghost" href="#features">Learn more</a>
+        </div>
+        <div class="trust"><span>✓ Real-time workspace</span><span>✓ Risk-aware tools</span><span>✓ Mobile ready</span></div>
+      </div>
+      <div class="hero-card">
+        <div class="card-top"><span>AI MARKET SIGNAL</span><span class="live">LIVE</span></div>
+        <div class="signal"><div><small>BTC / USD</small><strong>$67,482.20</strong></div><div class="up">+2.84%</div></div>
+        <div class="chart"><svg viewBox="0 0 500 180" preserveAspectRatio="none"><polyline points="0,150 45,138 85,151 120,115 160,125 205,82 245,105 285,72 325,92 365,42 405,58 445,28 500,36"/></svg></div>
+        <div class="ai-note"><span class="spark">✦</span><div><b>AI Insight</b><p>Momentum is positive. Review volatility and position size before trading.</p></div></div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-head"><div><div class="eyebrow">BUILT FOR CLARITY</div><h2>Everything you need in one box.</h2></div><p>Designed as a trading intelligence workspace—not a promise of guaranteed returns.</p></div>
+      <div class="grid3">
+        <article class="feature"><div class="icon">✦</div><h3>AI Insights</h3><p>Turn market data into clear, readable signals and research prompts.</p></article>
+        <article class="feature"><div class="icon">⌁</div><h3>Market Workspace</h3><p>Track watchlists, charts, prices and market activity from one screen.</p></article>
+        <article class="feature"><div class="icon">◈</div><h3>Risk Tools</h3><p>Plan position size, stop levels and exposure before making a trade.</p></article>
+      </div>
+    </section>
+
+    <section class="section dark" id="markets">
+      <div class="section-head"><div><div class="eyebrow">MARKET PULSE</div><h2>Watch your markets.</h2></div><span class="muted">Demo data for interface preview</span></div>
+      <div class="table-wrap"><table><thead><tr><th>Asset</th><th>Price</th><th>24h</th><th>Trend</th></tr></thead><tbody>
+        <tr><td>₿ Bitcoin <small>BTC</small></td><td>$67,482.20</td><td class="positive">+2.84%</td><td><div class="mini-chart"></div></td></tr>
+        <tr><td>Ξ Ethereum <small>ETH</small></td><td>$3,516.40</td><td class="positive">+1.72%</td><td><div class="mini-chart alt"></div></td></tr>
+        <tr><td>◎ Solana <small>SOL</small></td><td>$178.31</td><td class="negative">-0.62%</td><td><div class="mini-chart down"></div></td></tr>
+      </tbody></table></div>
+    </section>
+
+    <section class="section dashboard" id="dashboard">
+      <div class="section-head"><div><div class="eyebrow">DEMO DASHBOARD</div><h2>Your trading command center.</h2></div><button class="btn small" onclick="alert('Demo mode: connect a real trading API and authenticated backend to enable live accounts.')">Connect account</button></div>
+      <div class="dash-grid">
+        <div class="balance card"><small>PORTFOLIO VALUE</small><strong>$24,680.00</strong><span class="positive">+4.21% this month</span><hr><div class="row"><span>Available cash</span><b>$8,420.00</b></div><div class="row"><span>Open positions</span><b>4</b></div></div>
+        <div class="card allocation"><small>ALLOCATION</small><div class="donut"></div><div class="legend"><span><i></i> Digital assets 45%</span><span><i></i> Equities 35%</span><span><i></i> Cash 20%</span></div></div>
+        <div class="card ai-panel"><small>TRADE BOX AI</small><h3>What should I review?</h3><p>Ask the AI assistant to summarize market conditions, explain a chart, or create a risk checklist.</p><button class="ghost full" onclick="aiDemo()">Ask AI Assistant ✦</button><div id="ai-output" class="ai-output">Ready for your question.</div></div>
+      </div>
+      <div class="disclaimer">Demo dashboard only. Values shown here are illustrative and are not real account balances, trading results, or investment returns.</div>
+    </section>
+
+    <section class="cta">
+      <div><div class="eyebrow">TRADE BOX AI</div><h2>Build a better trading workflow.</h2><p>Research first. Manage risk. Make your own decisions.</p></div>
+      <a class="btn" href="#dashboard">Enter Demo →</a>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="section-head"><div><div class="eyebrow">FAQ</div><h2>Start with clarity.</h2></div></div>
+      <details open><summary>Does Trade Box AI guarantee profits?</summary><p>No. The website is designed as a trading intelligence interface. Trading and investing involve risk, and no return is guaranteed.</p></details>
+      <details><summary>Are the dashboard numbers real?</summary><p>No. The included dashboard uses clearly labeled demo values. A production version should connect to verified market APIs and authenticated user accounts.</p></details>
+      <details><summary>Can this become a real platform?</summary><p>Yes. A production build can add secure authentication, a database, market-data APIs, payment processing, audit logs and regulated brokerage/exchange integrations.</p></details>
+    </section>
+  </main>
+
+  <footer><div class="brand"><span class="logo">TB</span><span>Trade Box <b>AI</b></span></div><p>© 2026 Trade Box AI. Trading involves risk. Demo interface.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

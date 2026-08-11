@@ -1,0 +1,1 @@
+function aiDemo(){const el=document.getElementById("ai-output");el.textContent="AI demo: Review volatility, position size and downside risk before placing a trade. Connect a verified market-data provider and backend to enable live analysis.";}
